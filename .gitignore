@@ -1,4 +1,3 @@
-.env
 /vendor
 
 /public/profile
@@ -6,4 +5,5 @@
 /storage/*.backup 
 /storage/app/public 
 /storage/framework
-/.vscode
+config.bat
+node_modules
